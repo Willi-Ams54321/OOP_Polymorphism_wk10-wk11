@@ -13,7 +13,7 @@ public class Electronics extends Product {
 
     @Override
     public String toString() {
-        return super.toString()+warrantyMonths;
+        return super.toString()+" | Warranty: " +warrantyMonths;
     }
 
     @Override
