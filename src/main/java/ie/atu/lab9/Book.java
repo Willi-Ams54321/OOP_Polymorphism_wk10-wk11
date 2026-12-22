@@ -2,7 +2,7 @@ package ie.atu.lab9;
 
 import org.example.Product;
 
-public class Book  extends Product {
+public class Book  extends Product implements Printable {
 
     private String author;
     public Book(String name, double price, String author) {
@@ -20,5 +20,8 @@ public class Book  extends Product {
     public double calculatePrice() {
         return getPrice() * 0.90;
     }
-
+    @Override
+    public String getDisplayText() {
+        return toString()+ "| Final price: "+calculatePrice();
+    }
 }
